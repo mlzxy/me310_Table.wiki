@@ -8,3 +8,10 @@ var Node = {};                  // Node Modules
 var Class = {};                 // Classes
 var Constant = {};              // Constant
 ```
+
+
+### Main Function
+
+```js
+main   //main function for the whole program
+```
