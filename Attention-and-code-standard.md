@@ -1,7 +1,7 @@
 
 ### How to integrate
 
-> Only Pull requests will be considered.
+> Only Pull requests should be considered.
 
 
 ### Naming Convention
