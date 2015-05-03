@@ -21,7 +21,7 @@ skt.commit();
 
 ```js
 var theme = new Theme([image_element]);
-$scope.app.settings.theme = theme;
+theme.apply();
 ```
 
 
