@@ -12,6 +12,7 @@
 
 - Variable Name: snake_case
 
+- Global Variable Name: PascalCase
 
 ### Keep in mind
 
