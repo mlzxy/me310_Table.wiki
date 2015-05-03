@@ -1,5 +1,7 @@
 ```shell
-git clone https://github.com/BenBBear/me310_Table/  me310_Table && cd ./me310_Table ## Download
+git clone https://github.com/BenBBear/me310_Table/  me310_Table   ## Download
+cd ./me310_Table
+git checkout version2-master
 npm run-script deps  ## Install Dependencies
 npm run-script run  ## run program with node-webkit-builder
 npm run-script package  ## package the program
