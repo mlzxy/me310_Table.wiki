@@ -1,3 +1,9 @@
+
+### How to integrate
+
+> Only Pull requests will be considered.
+
+
 ### Naming Convention
 
 - Class Name: PascalCase
