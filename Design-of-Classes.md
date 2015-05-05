@@ -28,7 +28,7 @@ theme.apply();
 - **PhotoGallery**
 
 ```js
-var photo_gallery = new PhotoGallery([place]);
+var photo_gallery = new PhotoGallery(opt);
 ```
 
 ## Global Singleton
