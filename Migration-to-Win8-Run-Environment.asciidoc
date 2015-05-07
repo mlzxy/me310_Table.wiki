@@ -13,7 +13,7 @@ I spend a lot of time trying to make the current app works in windows, but still
 
 2. read every image file as base64 string
 
-3. make sure that the win accepts mobile http requests, strangely in my old win pc, the server won't respond to http request from my iphone, unless my iphone is the access point.
+3. make sure that the win accepts mobile http requests, strangely in my old win pc, the server won't respond to http request from my iphone, unless my iphone is the access point. *also probably due to iphone*
 
 
 ### Help
