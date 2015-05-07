@@ -1,0 +1,24 @@
+
+### Why
+
+Because win8 support touch screen, however, neither mac nor linux has this. Touch Screen **may or may not** work properly under mac or linux. 
+
+> I hope the touch screen in stanford support mac, since migrating a nodejs program to windows could be terrible. 
+
+### List
+
+1. put `ionic` into `lib/other`
+
+2. read every image file as base64 string
+
+3. make sure that the win accepts mobile http requests, strangely in my old win pc, the server won't respond to http request from my iphone.
+
+
+### Help
+
+Could you stanford guys check the touch screen that you build and see if it supports mac or not, or does it work properly when connecting to a mac osx?
+
+**It's very very very Important.**
+
+
+
