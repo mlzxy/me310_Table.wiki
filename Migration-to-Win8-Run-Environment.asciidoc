@@ -5,13 +5,15 @@ Because win8 support touch screen, however, neither mac nor linux has this. Touc
 
 > I hope the touch screen in stanford support mac, since migrating a nodejs program to windows could be terrible. 
 
-### List
+I spend a lot of time trying to make the current app works in windows, but still has little bugs, and i m not sure what the future would be.
+
+### Tips for Easier Migration
 
 1. put `ionic` into `lib/other`
 
 2. read every image file as base64 string
 
-3. make sure that the win accepts mobile http requests, strangely in my old win pc, the server won't respond to http request from my iphone.
+3. make sure that the win accepts mobile http requests, strangely in my old win pc, the server won't respond to http request from my iphone, unless my iphone is the access point.
 
 
 ### Help
