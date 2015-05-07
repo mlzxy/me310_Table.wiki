@@ -18,9 +18,10 @@ I spend a lot of time trying to make the current app works in windows, but still
 
 ### Help
 
-Could you stanford guys check the touch screen that you build and see if it supports mac or not, or does it work properly when connecting to a mac osx?
+Could you stanford fellows check the touch screen that you build and see if it supports mac or not, or does it work properly when connecting to a mac osx?
 
 **It's very very very Important.**
 
+> Oh, great!!! The Touch Screen from Stanford works fine.
 
 
